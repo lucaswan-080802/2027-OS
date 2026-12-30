@@ -32,6 +32,8 @@ Open the address Vite prints (usually http://localhost:5173).
 
 ## Deploy
 
+Every push to `main` tests, builds and publishes to GitHub Pages ([workflow](.github/workflows/deploy.yml)) at https://lucaswan-080802.github.io/2027-OS/. One-time setup: repository **Settings → Pages → Source: GitHub Actions**.
+
 `dist/` is a static site. Upload it to any HTTPS static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages). Routing is hash-based and asset paths are relative, so no rewrite rules are needed and a sub-folder works.
 
 Install it on a phone from the browser menu (**Add to Home Screen**). After the first load it works offline, and a new version applies the next time the app is opened.
