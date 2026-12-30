@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+:root {
+  --bg: #faf7f0; --surface: #fffdf8; --ink: #23302a; --muted: #5a655d; --line: #e5dfd1;
+  --primary: #24533d; --on-primary: #ffffff; --sage: #e4ecde; --gold: #86650f; --gold-fill: #f3e6bf;
+  --coral: #a93f26; --coral-fill: #fbe3dc; --chart-1: #2e7d55; --chart-2: #b7791f;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --bg: #141915; --surface: #1b211d; --ink: #e9eee9; --muted: #a5b1a7; --line: #2f3a33;
+  --primary: #83c7a0; --on-primary: #0f1a13; --sage: #26332a; --gold: #e0bd66; --gold-fill: #3a311a;
+  --coral: #f2917a; --coral-fill: #3e2420; --chart-1: #3f9e70; --chart-2: #c08a2e;
+  color-scheme: dark;
+}
+@theme inline {
+  --color-bg: var(--bg); --color-surface: var(--surface); --color-ink: var(--ink); --color-muted: var(--muted); --color-line: var(--line);
+  --color-primary: var(--primary); --color-on-primary: var(--on-primary); --color-sage: var(--sage); --color-gold: var(--gold);
+  --color-gold-fill: var(--gold-fill); --color-coral: var(--coral); --color-coral-fill: var(--coral-fill);
+}
+body { background: var(--bg); color: var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.input { width: 100%; min-height: 2.5rem; border-radius: 0.6rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); padding: 0.4rem 0.7rem; font-size: 0.9rem; }
+input[type='checkbox'], input[type='radio'], input[type='range'] { accent-color: var(--primary); }
+.recharts-default-tooltip { background: var(--surface) !important; border-color: var(--line) !important; border-radius: 8px; color: var(--ink); }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
